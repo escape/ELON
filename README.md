@@ -11,9 +11,9 @@
 
 ## Overview
 
-**We find ourselves in an epoch that is part alpha, part beta—an unfinished code straddling democracy and authoritarianism.**
+**We find ourselves in an epoch that is part alpha, part beta — an unfinished code straddling democracy and authoritarianism.**
 
-Digital propaganda—often AI-assisted—threatens to undermine democratic processes and distort public discourse. The **ELON** framework (Expose, Learn, Organize, Neutralize) is a methodology combining *ethical marketing*, *critical data analysis*, and *civic responsibility* to safeguard truth and transparency in digital campaigns.
+AI-assisted propaganda and algorithmic amplification fuel digital tribalism, distorting public discourse and undermining democratic processes. The **ELON** framework (Expose, Learn, Organize, Neutralize) is a methodology combining *ethical marketing*, *critical data analysis*, and *civic responsibility* to safeguard truth and transparency in digital campaigns.
 
 This repository provides:
 - The **ELON Manifesto** outlining core principles and commitments.
